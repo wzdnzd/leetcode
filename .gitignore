@@ -1,4 +1,13 @@
-.vscode/
+# Single file
 .DS_Store
-.idea/
 leetcode.iml
+
+# Golang
+go.mod
+go.work
+leetcode_types.go
+
+# Directory
+.idea/
+.vscode/
+.winc-lc/
